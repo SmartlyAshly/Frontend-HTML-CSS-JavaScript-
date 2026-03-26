@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formatted Webpage</title>
+    <style>
+        /* Body background color */
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Blinking text */
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        .blink {
+            animation: blink 1s infinite;
+        }
+
+        /* Marquee text */
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .marquee p {
+            display: inline-block;
+            animation: marquee 10s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Heading styling */
+        h1, h2, h3 {
+            color: #333333;
+        }
+
+        /* Paragraph styling */
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Horizontal line styling */
+        hr {
+            border: 1px solid #333;
+            width: 80%;
+        }
+
+        /* Custom color class */
+        .highlight {
+            color: #FF6347;
+        }
+
+        .custom-font {
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+        }
+
+        /* Underline, bold, italics text styling */
+        .underline { text-decoration: underline; }
+        .bold { font-weight: bold; }
+        .italic { font-style: italic; }
+    </style>
+</head>
+<body>
+
+    <h1>This is a Main Heading (H1)</h1>
+
+    <h2>This is a Sub Heading (H2)</h2>
+
+    <h3>This is a Smaller Heading (H3)</h3>
+
+    <p class="highlight">This is a paragraph with <span class="bold">bold</span>, <span class="italic">italic</span>, and <span class="underline">underline</span> styles applied.</p>
+
+    <p>This is a normal paragraph with <span class="custom-font">a custom font</span> applied to it. It uses Courier New font-family and bold weight.</p>
+
+    <hr>
+
+    <p>This is a paragraph with <span class="highlight">color</span> applied to specific words using a custom class.</p>
+
+    <p><b>This text is bold.</b> <i>This text is italic.</i> <u>This text is underlined.</u></p>
+
+    <p class="blink">This text is blinking using CSS animations.</p>
+
+    <div class="marquee">
+        <p>This is a marquee text that moves across the screen.</p>
+    </div>
+
+    <br>
+
+    <p>This is a paragraph after a line break.</p>
+
+    <br>
+
+    <p>This is another paragraph after another line break.</p>
+
+</body>
+</html>

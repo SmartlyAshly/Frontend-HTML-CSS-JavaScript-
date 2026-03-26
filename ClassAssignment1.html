@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        input[type="radio"], input[type="checkbox"] {
+            margin-right: 10px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input[type="radio"] {
+            margin-right: 5px;
+        }
+        .buttons {
+            text-align: center;
+        }
+        .buttons input {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .buttons input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .buttons input[type="reset"] {
+            background-color: #f44336;
+            color: white;
+        }
+        .help-text {
+            background-color: #e7f3fe;
+            border: 1px solid #bce0fd;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Registration Form</h2>
+        
+        <!-- Form for user data -->
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="last-name">Last Name:</label>
+                <input type="text" id="last-name" name="last-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="Male" required> 
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female"> 
+                <label for="female">Female</label>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Qualifications:</label>
+                <input type="checkbox" id="matric" name="qualifications" value="Matric">
+                <label for="matric">Matric</label><br>
+                <input type="checkbox" id="fsc" name="qualifications" value="F.Sc.">
+                <label for="fsc">F.Sc.</label><br>
+                <input type="checkbox" id="bsc" name="qualifications" value="B.Sc.">
+                <label for="bsc">B.Sc.</label>
+            </div>
+
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+
+        <div class="help-text">
+            <p>Here is the complete form where user can enter their information. After pressing "Submit" button, user data can be used for further purpose.</p>
+        </div>
+    </div>
+
+</body>
+</html>
